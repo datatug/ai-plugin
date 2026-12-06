@@ -5,7 +5,7 @@ status: Implementing
 
 # Feature: Namespaced DataTug Agent Skills
 
-> [SpecScore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/datatug/ai-plugin/spec/features/namespaced-agent-skills?op=explore) | [Edit](https://specscore.studio/app/github.com/datatug/ai-plugin/spec/features/namespaced-agent-skills?op=edit) | [Ask question](https://specscore.studio/app/github.com/datatug/ai-plugin/spec/features/namespaced-agent-skills?op=ask) | [Request change](https://specscore.studio/app/github.com/datatug/ai-plugin/spec/features/namespaced-agent-skills?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/datatug/ai-plugin/spec/features/namespaced-agent-skills?op=explore) | [Edit](https://specscore.studio/app/github.com/datatug/ai-plugin/spec/features/namespaced-agent-skills?op=edit) | [Ask question](https://specscore.studio/app/github.com/datatug/ai-plugin/spec/features/namespaced-agent-skills?op=ask) | [Request change](https://specscore.studio/app/github.com/datatug/ai-plugin/spec/features/namespaced-agent-skills?op=request-change) |
 **Status:** Implementing
 **Source Ideas:** —
 

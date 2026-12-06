@@ -15,7 +15,7 @@ concurrency:
 env:
   # Exact versions: bump deliberately. The mod needs Claude Code >= 2.1.287.
   CLAUDE_CODE_VERSION: "2.1.301"
-  SPECSCORE_VERSION: "v0.55.0"
+  SPECSCORE_VERSION: "v0.60.0"
 
 jobs:
   mod:

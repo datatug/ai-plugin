@@ -68,7 +68,7 @@ A two-to-three-week spike that nails one job: **turn a plain-language statement 
 | Should-be-true | A derived copy of resolved links can be materialized onto entities for fast reads and kept consistent with the authoritative mapping. | Prototype generate-from-mapping + a `datatug validate` check that flags drift, plus a regenerate step; confirm the copy is marked generated so it is never hand-edited. |
 | Might-be-true | Scan-derived `NamePatterns` can auto-suggest field mappings well enough to make the seeded draft genuinely useful. | Run scan on a demo DB and inspect how many columns get plausible field suggestions. |
 
-## SpecScore Integration
+## SpecsCore Integration
 - **New Features this would create:** (1) entity/semantic **authoring CLI verbs** in `datatug-cli`; (2) an **NL semantic-authoring skill** in `ai-plugin` that wraps them; (3) a **read-back skill** that renders current semantic metadata.
 - **Existing Features affected:** existing CLI-wrapper skills (`datatug-` prefix rename); `scan` (becomes the seed source for initial drafts); the datatug-core data model (a **new dedicated mapping artifact** + its schema/validation, rather than altering scanned-column or entity structures).
 - **Dependencies:** sequencing is deliberate — this skills Idea is defined **first** and is the source of truth for designing the CLI verb surface. A CLI Idea/Feature is then derived from it in `datatug-cli` (already spec-managed) and implemented; the skills Features (here in `ai-plugin`) are built on top once the verbs land.
