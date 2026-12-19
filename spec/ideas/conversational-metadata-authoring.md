@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Approved
 ---
 
@@ -81,4 +81,4 @@ A two-to-three-week spike that nails one job: **turn a plain-language statement 
 - Should `ai-plugin` itself be brought under specscore management (`specscore init`) so these Idea/Feature artifacts lint, or remain a plain repo?
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*
