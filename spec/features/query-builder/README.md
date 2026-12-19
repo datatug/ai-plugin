@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Approved
 ---
 
@@ -153,4 +153,4 @@ Each AC is an observable agent behavior (which tools are called, with what paylo
 - How should the agent detect that the dalgo AST cannot express a request (REQ:choose-mode) — attempt TugQL and fall back to native on failure, or consult a daemon capability response — so the TugQL→native decision is consistent rather than a pure guess?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
